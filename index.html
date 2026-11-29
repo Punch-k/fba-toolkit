@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FBA Toolkit: profit, inventory and launch planning for Amazon US and Canada</title>
+<meta name="description" content="Free, private Amazon FBA toolkit for US and Canada sellers: profit and fee calculator, product research scorecard, reorder planner, landed cost and shipment planner, PPC calculator, launch checklist, Seller Central report import, money recovery (fee overcharges, lost inventory, refunds without return), settlement profit by SKU, US-Canada price parity, cash-flow planning and an AI advisor that works with local models.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0c0e'/%3E%3Cpath d='M14 40l18-22 18 22' fill='none' stroke='%23c9a84c' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='46' r='4' fill='%23c9a84c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="sidebar"><span></span><span></span><span></span></button>
+  <div class="brand"><span class="brand-mark" aria-hidden="true">▲</span> FBA <b>Toolkit</b></div>
+  <div class="mkt" role="radiogroup" aria-label="Marketplace">
+    <button type="button" role="radio" data-mkt="US" aria-checked="true">US</button>
+    <button type="button" role="radio" data-mkt="CA" aria-checked="false">Canada</button>
+  </div>
+  <button type="button" class="ai-fab" id="aiOpen" aria-controls="aiPanel" aria-expanded="false">✦ Ask AI</button>
+</header>
+
+<nav class="sidebar" id="sidebar" aria-label="Modules">
+  <a href="#profit" data-view="profit"><i>01</i>Profit calculator</a>
+  <a href="#research" data-view="research"><i>02</i>Product research</a>
+  <a href="#inventory" data-view="inventory"><i>03</i>Inventory and reorder</a>
+  <a href="#landed" data-view="landed"><i>04</i>Landed cost and shipment</a>
+  <a href="#ppc" data-view="ppc"><i>05</i>PPC calculator</a>
+  <a href="#launch" data-view="launch"><i>06</i>Launch checklist</a>
+  <a href="#import" data-view="import"><i>07</i>Report import</a>
+  <a href="#recovery" data-view="recovery"><i>08</i>Money recovery</a>
+  <a href="#settings" data-view="settings" class="nav-sub">Settings, AI and data</a>
+  <p class="side-note">Private by design: everything stays in this browser. Fees as of <span id="feesAsOf"></span>.</p>
+</nav>
+
+<main id="main" tabindex="-1">
+  <section class="view" id="view-profit" aria-labelledby="h-profit"></section>
+  <section class="view" id="view-research" aria-labelledby="h-research"></section>
+  <section class="view" id="view-inventory" aria-labelledby="h-inventory"></section>
+  <section class="view" id="view-landed" aria-labelledby="h-landed"></section>
+  <section class="view" id="view-ppc" aria-labelledby="h-ppc"></section>
+  <section class="view" id="view-launch" aria-labelledby="h-launch"></section>
+  <section class="view" id="view-import" aria-labelledby="h-import"></section>
+  <section class="view" id="view-recovery" aria-labelledby="h-recovery"></section>
+  <section class="view" id="view-settings" aria-labelledby="h-settings"></section>
+</main>
+
+<aside class="ai-panel" id="aiPanel" aria-label="AI assistant" hidden>
+  <div class="ai-head">
+    <div><b>✦ FBA AI</b><span id="aiStatus" class="ai-status">Built-in advisor</span></div>
+    <button type="button" class="icon-btn" id="aiClose" aria-label="Close AI panel">✕</button>
+  </div>
+  <div class="ai-quick" id="aiQuick"></div>
+  <div class="ai-log" id="aiLog" aria-live="polite"></div>
+  <form class="ai-form" id="aiForm">
+    <label class="sr" for="aiInput">Ask about your numbers</label>
+    <textarea id="aiInput" rows="2" placeholder="Ask about your numbers, e.g. how do I get margin above 30%?"></textarea>
+    <button type="submit" class="btn">Send</button>
+  </form>
+</aside>
+
+<script src="assets/fees.js"></script>
+<script src="assets/calc.js"></script>
+<script src="assets/audits.js"></script>
+<script src="assets/ai.js"></script>
+<script src="assets/recovery.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
