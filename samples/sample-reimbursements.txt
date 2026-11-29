@@ -1,0 +1,2 @@
+approval-date	reimbursement-id	case-id	amazon-order-id	reason	sku	fnsku	asin	product-name	condition	currency-unit	amount-per-unit	amount-total	quantity-reimbursed-cash	quantity-reimbursed-inventory	quantity-reimbursed-total	original-reimbursement-id	original-reimbursement-type
+2026-11-15T10:00:00+00:00	9000000001			Lost_Warehouse	DEMO-BOARD-01	X00DEMO001	B0DEMO0001	Demo bamboo cutting board set	New	USD	8.50	25.50	3	0	3		

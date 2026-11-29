@@ -1,0 +1,23 @@
+settlement-id	settlement-start-date	settlement-end-date	deposit-date	total-amount	currency	transaction-type	order-id	merchant-order-id	adjustment-id	shipment-id	marketplace-name	amount-type	amount-description	amount	fulfillment-id	posted-date	posted-date-time	order-item-code	merchant-order-item-id	merchant-adjustment-item-id	sku	quantity-purchased	promotion-id
+DEMO1	2026-11-01T00:00:00+00:00	2026-11-15T00:00:00+00:00	2026-11-17T00:00:00+00:00	22.16	USD																		
+DEMO1						Order	111-0000003-0000003				Amazon.com	ItemPrice	Principal	89.97	AFN	2026-11-10					DEMO-BOARD-01	3	
+DEMO1						Order	111-0000003-0000003				Amazon.com	ItemPrice	Tax	7.20	AFN	2026-11-10					DEMO-BOARD-01	3	
+DEMO1						Order	111-0000003-0000003				Amazon.com	ItemWithheldTax	MarketplaceFacilitatorTax-Principal	-7.20	AFN	2026-11-10					DEMO-BOARD-01	3	
+DEMO1						Order	111-0000003-0000003				Amazon.com	ItemFees	Commission	-13.50	AFN	2026-11-10					DEMO-BOARD-01		
+DEMO1						Order	111-0000003-0000003				Amazon.com	ItemFees	FBAPerUnitFulfillmentFee	-21.45	AFN	2026-11-10					DEMO-BOARD-01		
+DEMO1						Order	111-0000004-0000004				Amazon.com	ItemPrice	Principal	51.96	AFN	2026-11-10					DEMO-SPOON-02	4	
+DEMO1						Order	111-0000004-0000004				Amazon.com	ItemPrice	Tax	4.16	AFN	2026-11-10					DEMO-SPOON-02	4	
+DEMO1						Order	111-0000004-0000004				Amazon.com	ItemWithheldTax	MarketplaceFacilitatorTax-Principal	-4.16	AFN	2026-11-10					DEMO-SPOON-02	4	
+DEMO1						Order	111-0000004-0000004				Amazon.com	ItemFees	Commission	-7.80	AFN	2026-11-10					DEMO-SPOON-02		
+DEMO1						Order	111-0000004-0000004				Amazon.com	ItemFees	FBAPerUnitFulfillmentFee	-17.68	AFN	2026-11-10					DEMO-SPOON-02		
+DEMO1						Order	111-0000005-0000005				Amazon.com	ItemPrice	Principal	49.98	AFN	2026-11-10					DEMO-TOWEL-03	2	
+DEMO1						Order	111-0000005-0000005				Amazon.com	ItemPrice	Tax	4.00	AFN	2026-11-10					DEMO-TOWEL-03	2	
+DEMO1						Order	111-0000005-0000005				Amazon.com	ItemWithheldTax	MarketplaceFacilitatorTax-Principal	-4.00	AFN	2026-11-10					DEMO-TOWEL-03	2	
+DEMO1						Order	111-0000005-0000005				Amazon.com	ItemFees	Commission	-7.50	AFN	2026-11-10					DEMO-TOWEL-03		
+DEMO1						Order	111-0000005-0000005				Amazon.com	ItemFees	FBAPerUnitFulfillmentFee	-11.10	AFN	2026-11-10					DEMO-TOWEL-03		
+DEMO1						Refund	112-0000002-0000002				Amazon.com	ItemPrice	Principal	-29.99	AFN	2026-08-25					DEMO-BOARD-01		
+DEMO1						Refund	112-0000002-0000002				Amazon.com	ItemFees	Commission	4.50	AFN	2026-08-25					DEMO-BOARD-01		
+DEMO1						Refund	113-0000009-0000009				Amazon.com	ItemPrice	Principal	-12.99	AFN	2026-08-18					DEMO-SPOON-02		
+DEMO1						Refund	113-0000009-0000009				Amazon.com	ItemFees	Commission	1.95	AFN	2026-08-18					DEMO-SPOON-02		
+DEMO1						other-transaction					Amazon.com	other-transaction	Storage Fee	-14.20		2026-11-08							
+DEMO1						other-transaction					Amazon.com	other-transaction	Subscription Fee	-39.99		2026-11-01							

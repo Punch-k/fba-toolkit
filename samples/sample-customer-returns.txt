@@ -1,0 +1,2 @@
+return-date	order-id	sku	asin	fnsku	product-name	quantity	fulfillment-center-id	detailed-disposition	reason	status	license-plate-number	customer-comments
+2026-09-02T12:00:00+00:00	112-0000002-0000002	DEMO-BOARD-01	B0DEMO0001	X00DEMO001	Demo bamboo cutting board set	1	PHX7	SELLABLE	UNWANTED_ITEM	Unit returned to inventory	LPNDEMO001	
